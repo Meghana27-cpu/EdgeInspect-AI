@@ -8,15 +8,17 @@ st.set_page_config(page_title="EdgeInspect AI", page_icon="🏭", layout="wide",
 import config
 from modules import services, ui
 
+
 NAV = [
-    ("Overview Dashboard", "dashboard"), ("Product Registration", "product_registration"),
-    ("Image Inspection", "image_inspection"), ("Live Inspection", "live_inspection"),
-    ("Multi-View Inspection", "multi_view"), ("Inspection History", "inspection_history"),
-    ("Analytics & Reports", "analytics"), ("Model Performance", "model_performance"),
-    ("Edge Optimization", "edge_optimization"), ("IoT Monitoring", "iot_monitoring"),
+    ("Overview Dashboard", "dashboard"),
+    ("Product Registration", "product_registration"),
+    ("Image Inspection", "image_inspection"),
+    ("Multi-View Inspection", "multi_view"),
+    ("Inspection History", "inspection_history"),
+    ("Analytics & Reports", "analytics"),
+    ("Model Performance", "model_performance"),
     ("System Settings", "settings"),
 ]
-
 services.init()
 ui.load_css()
 with st.sidebar:
